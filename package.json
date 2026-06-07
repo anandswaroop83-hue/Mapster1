@@ -1,0 +1,17 @@
+{
+  "name": "patna-site-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram bot that turns Google Maps business listings into one-page websites for Patna local businesses.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "express": "^4.19.2"
+  }
+}
